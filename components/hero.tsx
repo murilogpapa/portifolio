@@ -16,7 +16,7 @@ export function Hero({ c }: { c: Content }) {
       <Note>rounded-full bg-black ring-1 ring-white/10</Note>
       <div className={cn("rule-t flex flex-wrap items-center gap-3 pt-4 pb-7", PX)}>
         <a
-          href="#notchmuc"
+          href="#tapybot"
           className="animate-rise flex max-w-full items-center gap-3.5 rounded-full border border-island-line bg-black py-2 pr-4 pl-2 transition-transform hover:-translate-y-0.5 sm:pr-5"
           style={{ animationDelay: "80ms" }}
         >
@@ -34,7 +34,7 @@ export function Hero({ c }: { c: Content }) {
               {c.ui.building}
             </span>
             <span className="text-[15px] font-medium text-[#f2f2f3]">
-              NotchMuc<span className="hidden sm:inline">{c.ui.buildingDesc}</span>
+              Tapybot<span className="hidden sm:inline">{c.ui.buildingDesc}</span>
             </span>
           </span>
           <ArrowUpRight size={16} aria-hidden="true" className="shrink-0 text-[#8e8e96]" />

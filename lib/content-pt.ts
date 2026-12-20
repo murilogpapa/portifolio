@@ -4,7 +4,7 @@ export const pt: Content = {
   meta: {
     title: "Murilo G. Papa · Desenvolvedor full stack",
     description:
-      "Desenvolvedor full stack com foco em front-end. Construo aplicações web completas com React, Next.js, TypeScript e Supabase, como o NotchMuc e o Salão Bio.",
+      "Desenvolvedor full stack com foco em front-end. Construo aplicações web completas com React, Next.js, TypeScript e Supabase, como o Tapybot e o Salão Bio.",
   },
   profile: {
     role: "Desenvolvedor full stack.",
@@ -22,46 +22,21 @@ export const pt: Content = {
   ],
   featured: [
     {
-      id: "notchmuc",
-      name: "NotchMuc",
+      id: "tapybot",
+      name: "Tapybot",
       badge: "2026 · atual",
-      kind: "App desktop",
+      kind: "App + site",
       highlight: true,
       description:
-        "Barra estilo Dynamic Island no topo da tela, para Windows e macOS, com anéis de uso das IAs, notas, tarefas, mídia, espelho da câmera e bandeja de arquivos.",
+        "App de gestão para oficinas maker com impressoras 3D, lasers, impressoras UV e prensas térmicas. Controla estoque, manutenção das máquinas, preço de cada trabalho e a fila de produção.",
       bullets: [
-        "Mucky, assistente de IA 100% local (Qwen2.5 via llama.cpp), com ferramentas limitadas por allowlist",
-        "Site de vendas com OAuth (Google, Discord, GitHub), Stripe Checkout e licenças por dispositivo",
-        "Temas personalizáveis, compartilháveis por link",
+        "Tapy, assistente de IA com histórico de problemas e soluções por máquina, que responde pelos manuais com as fontes e aceita foto e voz",
+        "Integração na rede local com Bambu Lab, Klipper, Prusa, xTool e tomadas Shelly",
+        "iPhone, Android e web, em português, inglês e espanhol",
       ],
-      stack: ["Tauri", "Next.js", "Supabase", "Stripe", "llama.cpp"],
-      site: { url: "https://notchmuc.murilogp.dev", label: "notchmuc.murilogp.dev" },
+      stack: ["Next.js", "React", "Supabase", "Swift", "Kotlin"],
+      site: { url: "https://tapybot.app", label: "tapybot.app" },
       preview: { kind: "live" },
-    },
-    {
-      id: "salaobio",
-      name: "Salão Bio",
-      badge: "2026 · no ar",
-      kind: "SaaS",
-      highlight: true,
-      description:
-        "Sistema de agendamento online para barbearias, salões e estúdios. O cliente escolhe serviço, profissional e horário pelo navegador, sem baixar app nem criar conta.",
-      bullets: [
-        "Painel do dono e da equipe: serviços e preços, agenda por profissional, folgas, relatórios e várias lojas",
-        "Balcão do dia com encaixes, pagamentos, faltas e histórico do cliente",
-        "Página própria por loja em subdomínio, com a marca dela e instalável como app (PWA)",
-      ],
-      stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PWA"],
-      site: { url: "https://salaobio.com.br", label: "salaobio.com.br" },
-      preview: {
-        kind: "image",
-        src: "/projetos/salao-bio.webp",
-        alt: "Página inicial do Salão Bio, com a apresentação do produto, como funciona, personalização, planos e perguntas frequentes",
-        width: 1418,
-        height: 8000,
-        barLabel: "salaobio.com.br",
-        scroll: true,
-      },
     },
   ],
   otherProjects: [
@@ -92,8 +67,20 @@ export const pt: Content = {
       description:
         "Suporte impresso em 3D com NFC, ligado a um álbum digital de figurinhas da Copa 2026.",
       stack: "Next.js · Supabase · NFC",
-      href: "https://figurinhas.o3dmuc.com.br",
-      cta: "Abrir o álbum",
+    },
+    {
+      name: "NotchMuc",
+      meta: "2026 · app desktop",
+      description:
+        "Barra estilo Dynamic Island no topo da tela, para Windows e macOS, com assistente de IA 100% local, notas, tarefas, mídia e bandeja de arquivos. Site de vendas com OAuth, Stripe e licenças por dispositivo.",
+      stack: "Tauri · Next.js · Supabase · Stripe · llama.cpp",
+    },
+    {
+      name: "Salão Bio",
+      meta: "2026 · SaaS",
+      description:
+        "Agendamento online para barbearias e salões: o cliente marca pelo navegador, sem baixar app nem criar conta. Painel com agenda por profissional, balcão do dia, relatórios e página própria por loja (PWA).",
+      stack: "Next.js · TypeScript · Supabase · PWA",
     },
   ],
   schoolProjects: [
@@ -198,11 +185,11 @@ export const pt: Content = {
     themeTitle: "Alternar tema",
     langSwitch: "Read in English",
     building: "Construindo agora",
-    buildingDesc: ", uma ilha interativa no topo da tela",
+    buildingDesc: ", gestão de oficinas maker",
     seeProjects: "Ver projetos",
     resume: "Currículo em PDF",
     projectsTitle: "Projetos",
-    projectsSubtitle: "O NotchMuc está rodando aqui dentro, ao vivo: pode clicar e mexer.",
+    projectsSubtitle: "O Tapybot está rodando aqui dentro, ao vivo: pode clicar e mexer.",
     allOnGithub: "Tudo no GitHub",
     openSite: "Abrir {label}",
     tech: "Tecnologias",

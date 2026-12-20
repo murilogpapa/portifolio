@@ -4,7 +4,7 @@ export const en: Content = {
   meta: {
     title: "Murilo G. Papa · Full stack developer",
     description:
-      "Full stack developer focused on front-end. I build complete web applications with React, Next.js, TypeScript and Supabase, like NotchMuc and Salão Bio.",
+      "Full stack developer focused on front-end. I build complete web applications with React, Next.js, TypeScript and Supabase, like Tapybot and Salão Bio.",
   },
   profile: {
     role: "Full stack developer.",
@@ -22,46 +22,21 @@ export const en: Content = {
   ],
   featured: [
     {
-      id: "notchmuc",
-      name: "NotchMuc",
+      id: "tapybot",
+      name: "Tapybot",
       badge: "2026 · current",
-      kind: "Desktop app",
+      kind: "App + website",
       highlight: true,
       description:
-        "A Dynamic Island style bar at the top of the screen, for Windows and macOS, with AI usage rings, notes, tasks, media, a camera mirror and a file tray.",
+        "A management app for maker workshops running 3D printers, lasers, UV printers and heat presses. It tracks stock, machine maintenance, job pricing and the production queue.",
       bullets: [
-        "Mucky, a 100% local AI assistant (Qwen2.5 via llama.cpp), with tools limited by an allowlist",
-        "Sales website with OAuth (Google, Discord, GitHub), Stripe Checkout and per-device licenses",
-        "Customizable themes that can be shared through a link",
+        "Tapy, an AI assistant that keeps a per-machine history of problems and fixes, answers from manufacturer manuals with sources and accepts photos and voice",
+        "Local network integration with Bambu Lab, Klipper, Prusa, xTool and Shelly plugs",
+        "iPhone, Android and web, in English, Portuguese and Spanish",
       ],
-      stack: ["Tauri", "Next.js", "Supabase", "Stripe", "llama.cpp"],
-      site: { url: "https://notchmuc.murilogp.dev", label: "notchmuc.murilogp.dev" },
+      stack: ["Next.js", "React", "Supabase", "Swift", "Kotlin"],
+      site: { url: "https://tapybot.app", label: "tapybot.app" },
       preview: { kind: "live" },
-    },
-    {
-      id: "salaobio",
-      name: "Salão Bio",
-      badge: "2026 · live",
-      kind: "SaaS",
-      highlight: true,
-      description:
-        "Online booking system for barbershops, salons and studios. Clients pick the service, the professional and the time slot right in the browser, with no app to download and no account to create.",
-      bullets: [
-        "Owner and staff dashboard: services and prices, schedules per professional, days off, reports and multiple locations",
-        "Daily front desk with walk-ins, payments, no-shows and client history",
-        "Each shop gets its own branded page on a subdomain, installable as an app (PWA)",
-      ],
-      stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PWA"],
-      site: { url: "https://salaobio.com.br", label: "salaobio.com.br" },
-      preview: {
-        kind: "image",
-        src: "/projetos/salao-bio.webp",
-        alt: "Salão Bio home page (in Portuguese), with the product overview, how it works, customization, plans and FAQ",
-        width: 1418,
-        height: 8000,
-        barLabel: "salaobio.com.br",
-        scroll: true,
-      },
     },
   ],
   otherProjects: [
@@ -92,8 +67,20 @@ export const en: Content = {
       description:
         "A 3D-printed sticker holder with NFC, linked to a digital sticker album for the 2026 World Cup.",
       stack: "Next.js · Supabase · NFC",
-      href: "https://figurinhas.o3dmuc.com.br",
-      cta: "Open the album",
+    },
+    {
+      name: "NotchMuc",
+      meta: "2026 · desktop app",
+      description:
+        "A Dynamic Island style bar at the top of the screen, for Windows and macOS, with a 100% local AI assistant, notes, tasks, media and a file tray. Sales website with OAuth, Stripe and per-device licenses.",
+      stack: "Tauri · Next.js · Supabase · Stripe · llama.cpp",
+    },
+    {
+      name: "Salão Bio",
+      meta: "2026 · SaaS",
+      description:
+        "Online booking for barbershops and salons: clients book in the browser, with no app to download and no account to create. Dashboard with schedules per professional, daily front desk, reports and a branded page per shop (PWA).",
+      stack: "Next.js · TypeScript · Supabase · PWA",
     },
   ],
   schoolProjects: [
@@ -199,11 +186,11 @@ export const en: Content = {
     themeTitle: "Switch theme",
     langSwitch: "Ler em português",
     building: "Building now",
-    buildingDesc: ", an interactive island at the top of the screen",
+    buildingDesc: ", a workshop app for makers",
     seeProjects: "See projects",
     resume: "Résumé (PDF)",
     projectsTitle: "Projects",
-    projectsSubtitle: "NotchMuc is running live right here: go ahead, click around.",
+    projectsSubtitle: "Tapybot is running live right here: go ahead, click around.",
     allOnGithub: "Everything on GitHub",
     openSite: "Open {label}",
     tech: "Technologies",
