@@ -35,7 +35,7 @@ export const pt: Content = {
         "iPhone, Android e web, em português, inglês e espanhol",
       ],
       stack: ["Next.js", "React", "Supabase", "Swift", "Kotlin"],
-      site: { url: "https://www.tapybot.app", label: "tapybot.app" },
+      site: { url: "https://www.tapybot.app/?ref=murilogp", label: "tapybot.app" },
       preview: { kind: "live" },
     },
   ],
